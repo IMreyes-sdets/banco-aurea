@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Inicio | Banco Áurea</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <a class="skip" href="#contenido">Saltar al contenido</a>
+        <div class="topbar">
+            <div class="wrap utility">
+                <span>Proyecto académico · Banco ficticio</span>
+                <div class="utility-links">
+                    <a href="servicios.html#banca-digital">Canales digitales</a>
+                    <a href="index.html#nosotros">Sobre nosotros</a>
+                    <a href="index.html#ayuda">Ayuda</a>
+                </div>
+            </div>
+        </div>
+        <header class="wrap header">
+            <a class="brand" href="index.html" aria-label="Banco Áurea, inicio">
+                <span class="brand-mark" aria-hidden="true">A</span>
+                <span>ÁUREA<small>BANCO</small></span>
+            </a>
+            <nav class="segments" aria-label="Navegación principal">
+                <a href="index.html" aria-current="page">Inicio</a>
+                <a href="index.html#productos">Banca personal</a>
+                <a href="index.html#nosotros">Nuestro enfoque</a>
+            </nav>
+        </header>
+        <nav class="product-nav" aria-label="Productos bancarios">
+            <div class="wrap menu-row">
+                <div class="mega-item">
+                    <button class="mega-trigger" type="button" aria-expanded="false" aria-controls="menu-cuentas">Cuentas <span aria-hidden="true">⌄</span></button>
+                    <div class="mega-panel" id="menu-cuentas" hidden>
+                        <div class="mega-column">
+                            <h3>Ahorro</h3>
+                            <a href="cuentas.html#ahorro">Cuenta de ahorro Áurea</a>
+                        </div>
+                        <div class="mega-column">
+                            <h3>Corrientes</h3>
+                            <a href="cuentas.html#corriente">Cuenta corriente</a>
+                        </div>
+                        <div class="mega-column">
+                            <h3>Soluciones digitales</h3>
+                            <a href="cuentas.html#digital">Cuenta digital</a>
+                        </div>
+                        <a class="outline-button all" href="cuentas.html">Ver cuentas</a>
+                    </div>
+                </div>
+                <div class="mega-item">
+                    <button class="mega-trigger" type="button" aria-expanded="false" aria-controls="menu-inversiones">Inversiones <span aria-hidden="true">⌄</span></button>
+                    <div class="mega-panel" id="menu-inversiones" hidden>
+                        <div class="mega-column">
+                            <h3>A plazo</h3>
+                            <a href="inversiones.html#deposito">Depósito a plazo</a>
+                        </div>
+                        <div class="mega-column">
+                            <h3>Planificación</h3>
+                            <a href="inversiones.html#ahorro-programado">Plan de ahorro programado</a>
+                        </div>
+                        <a class="outline-button all" href="inversiones.html">Ver inversiones</a>
+                    </div>
+                </div>
+                <div class="mega-item">
+                    <button class="mega-trigger" type="button" aria-expanded="false" aria-controls="menu-tarjetas">Tarjetas <span aria-hidden="true">⌄</span></button>
+                    <div class="mega-panel" id="menu-tarjetas" hidden>
+                        <div class="mega-column">
+                            <h3>Débito</h3>
+                            <a href="tarjetas.html#debito">Tarjeta Débito Áurea</a>
+                        </div>
+                        <div class="mega-column">
+                            <h3>Crédito</h3>
+                            <a href="tarjetas.html#credito">Tarjeta Crédito Áurea</a>
+                        </div>
+                        <a class="outline-button all" href="tarjetas.html">Ver tarjetas</a>
+                    </div>
+                </div>
+                <div class="mega-item">
+                    <button class="mega-trigger" type="button" aria-expanded="false" aria-controls="menu-prestamos">Préstamos <span aria-hidden="true">⌄</span></button>
+                    <div class="mega-panel" id="menu-prestamos" hidden>
+                        <div class="mega-column">
+                            <h3>Personales</h3>
+                            <a href="prestamos.html#personal">Préstamo personal</a>
+                        </div>
+                        <div class="mega-column">
+                            <h3>Vivienda</h3>
+                            <a href="prestamos.html#hipotecario">Préstamo hipotecario</a>
+                        </div>
+                        <a class="outline-button all" href="prestamos.html">Ver préstamos</a>
+                    </div>
+                </div>
+                <div class="mega-item">
+                    <button class="mega-trigger" type="button" aria-expanded="false" aria-controls="menu-seguros">Seguros <span aria-hidden="true">⌄</span></button>
+                    <div class="mega-panel" id="menu-seguros" hidden>
+                        <div class="mega-column">
+                            <h3>Personas</h3>
+                            <a href="seguros.html#vida">Seguro de vida</a>
+                        </div>
+                        <div class="mega-column">
+                            <h3>Bienes</h3>
+                            <a href="seguros.html#hogar">Seguro de hogar</a>
+                        </div>
+                        <a class="outline-button all" href="seguros.html">Ver seguros</a>
+                    </div>
+                </div>
+                <div class="mega-item">
+                    <button class="mega-trigger" type="button" aria-expanded="false" aria-controls="menu-servicios">Servicios <span aria-hidden="true">⌄</span></button>
+                    <div class="mega-panel" id="menu-servicios" hidden>
+                        <div class="mega-column">
+                            <h3>Canales digitales</h3>
+                            <a href="servicios.html#banca-digital">Banca digital</a>
+                        </div>
+                        <div class="mega-column">
+                            <h3>Pagos</h3>
+                            <a href="servicios.html#pagos">Pago de servicios</a>
+                        </div>
+                        <div class="mega-column">
+                            <h3>Orientación</h3>
+                            <a href="servicios.html#educacion">Educación financiera</a>
+                        </div>
+                        <a class="outline-button all" href="servicios.html">Ver servicios</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <main id="contenido">
+            <section class="hero">
+                <div class="wrap hero-inner">
+                    <div>
+                        <p class="eyebrow">BANCA PERSONAL · A TU RITMO</p>
+                        <h1>Construye el futuro que deseas.</h1>
+                        <p>Soluciones financieras sencillas para ahorrar, planificar y avanzar con confianza.</p>
+                        <a class="button" href="#productos">Explora nuestros productos</a>
+                    </div>
+                    <div class="card-art" aria-hidden="true">
+                        <div class="bank-card back-card"></div>
+                        <div class="bank-card front-card">
+                            <strong>ÁUREA</strong>
+                            <span class="chip"></span>
+                            <span>•••• •••• •••• 2026</span>
+                            <small>BANCA PERSONAL</small>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="wrap section" id="productos">
+                <p class="eyebrow">NUESTROS PRODUCTOS</p>
+                <h2>Soluciones para cada etapa</h2>
+                <div class="cards">
+                    <article class="product-card">
+                        <span class="number">01 / ÁUREA</span>
+                        <h3>Cuentas</h3>
+                        <p>Administra tus ingresos y crea hábitos de ahorro con opciones sencillas para tu día a día.</p>
+                        <a class="outline-button" href="cuentas.html">Conocer más <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="product-card">
+                        <span class="number">02 / ÁUREA</span>
+                        <h3>Inversiones</h3>
+                        <p>Alternativas de planificación para quienes desean reservar fondos durante un período determinado.</p>
+                        <a class="outline-button" href="inversiones.html">Conocer más <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="product-card">
+                        <span class="number">03 / ÁUREA</span>
+                        <h3>Tarjetas</h3>
+                        <p>Dos alternativas para administrar tus compras sin complicaciones, según tus necesidades.</p>
+                        <a class="outline-button" href="tarjetas.html">Conocer más <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="product-card">
+                        <span class="number">04 / ÁUREA</span>
+                        <h3>Préstamos</h3>
+                        <p>Financiamiento orientado a necesidades personales y proyectos de vivienda, con información clara para planificar.</p>
+                        <a class="outline-button" href="prestamos.html">Conocer más <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="product-card">
+                        <span class="number">05 / ÁUREA</span>
+                        <h3>Seguros</h3>
+                        <p>Propuestas de protección para el bienestar personal y la tranquilidad de tu hogar.</p>
+                        <a class="outline-button" href="seguros.html">Conocer más <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="product-card">
+                        <span class="number">06 / ÁUREA</span>
+                        <h3>Servicios</h3>
+                        <p>Conoce herramientas que facilitan la organización de tus finanzas, sin tener que acudir a una oficina para cada consulta.</p>
+                        <a class="outline-button" href="servicios.html">Conocer más <span aria-hidden="true">→</span></a>
+                    </article>
+                </div>
+            </section>
+            <section class="band" id="nosotros">
+                <div class="wrap section">
+                    <p class="eyebrow">NUESTRO ENFOQUE</p>
+                    <h2>Una banca cercana a las personas</h2>
+                    <p class="lead">Nos enfocamos en productos esenciales de banca personal, con información clara y una experiencia sin complicaciones.</p>
+                    <div class="cards">
+                        <article class="product-card">
+                            <h3>Misión</h3>
+                            <p>Facilitar la planificación financiera mediante soluciones comprensibles y accesibles.</p>
+                        </article>
+                        <article class="product-card">
+                            <h3>Visión</h3>
+                            <p>Promover una experiencia bancaria sencilla, responsable e innovadora.</p>
+                        </article>
+                        <article class="product-card">
+                            <h3>Valores</h3>
+                            <p>Integridad, transparencia, respeto, responsabilidad e innovación.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section class="wrap section" id="ayuda">
+                <p class="eyebrow">CENTRO DE AYUDA</p>
+                <h2>Preguntas frecuentes</h2>
+                <details><summary>¿Qué productos puedo conocer?</summary><p>Cuentas, inversiones, tarjetas, préstamos, seguros y servicios de banca personal. Cada categoría tiene su propia página informativa.</p></details>
+                <details><summary>¿Puedo contratar productos aquí?</summary><p>No. Este sitio es un proyecto académico y no permite solicitudes, transacciones ni registro de datos.</p></details>
+                <details><summary>¿Cómo puedo cuidar mis finanzas?</summary><p>Consulta nuestra sección de <a href="servicios.html#educacion">educación financiera</a> para conocer hábitos básicos de planificación.</p></details>
+            </section>
+        </main>
+        <footer>
+            <div class="wrap footer-content">
+                <div>
+                    <strong>ÁUREA BANCO</strong>
+                    <p>Tu futuro, nuestra prioridad.</p>
+                </div>
+                <div>
+                    <p>UASD · INF-5170 · Laboratorio de Programación III</p>
+                    <p>Ismailyn María Reyes · Práctica 3</p>
+                    <p>Demostración académica. No ofrece servicios financieros reales.</p>
+                    <a href="https://www.banreservas.com/" target="_blank" rel="noopener noreferrer">Referencia de arquitectura: Banreservas</a>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
